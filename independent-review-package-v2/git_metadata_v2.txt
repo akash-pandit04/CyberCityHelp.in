@@ -1,0 +1,57 @@
+BASELINE_MAIN_SHA=e84e61ed61d7dda1c8d97b4b4e023269efaaf383
+PREVIOUS_REVIEW_BRANCH=independent-review-package (907d4dfb68ebfa122f61c7878665fa042f515382)
+
+=== git log -1 main ===
+e84e61ed61d7dda1c8d97b4b4e023269efaaf383
+Akash Kumar Pandit <110347257+akash-pandit04@users.noreply.github.com>
+Sat Dec 12 01:36:12 2026 +0530
+Add CyberCityHelp.in static cyber safety toolkit, tools, and guides
+
+=== git ls-remote origin (before v2 push) ===
+ebd8ca232e2252b39638f74798bc8125abe203d9	HEAD
+907d4dfb68ebfa122f61c7878665fa042f515382	refs/heads/independent-review-package
+ebd8ca232e2252b39638f74798bc8125abe203d9	refs/heads/main
+907d4dfb68ebfa122f61c7878665fa042f515382	refs/pull/1/head
+
+=== git status --short (local uncommitted remediation working tree) ===
+M 404.html
+ M README.md
+ M about/index.html
+ M assets/css/styles.css
+ M assets/js/tools.js
+ M contact/index.html
+ M disclaimer/index.html
+ M guides/block-lost-stolen-phone-ceir/index.html
+ M guides/check-sim-cards-on-aadhaar-tafcop/index.html
+ M guides/digital-arrest-scam-india/index.html
+ M guides/file-cybercrime-complaint-india/index.html
+ M guides/hacked-whatsapp-instagram-recovery/index.html
+ M guides/index.html
+ M guides/qr-code-payment-scams/index.html
+ M guides/telegram-task-job-scams/index.html
+ M guides/upi-banking-security-checklist/index.html
+ M guides/upi-fraud-action-plan/index.html
+ M guides/whatsapp-apk-scam-removal/index.html
+ M index.html
+ M privacy-policy/index.html
+ M robots.txt
+ M sitemap.xml
+ M terms/index.html
+ M tools/index.html
+ M tools/link-checker/index.html
+ M tools/password-tool/index.html
+ M tools/scam-quiz/index.html
+?? _redirects
+?? assets/img/apple-touch-icon.png
+?? assets/img/favicon-32x32.png
+?? assets/img/og-image.png
+?? functions/
+?? guides/google-find-my-device-setup/
+?? guides/google-safe-browsing-transparency-report/
+
+=== git diff --check (exit code 0) ===
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/css/styles.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'assets/js/tools.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'robots.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'sitemap.xml', LF will be replaced by CRLF the next time Git touches it
